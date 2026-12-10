@@ -4,7 +4,8 @@
   <img src="https://www.image2url.com/r2/default/gifs/1796875863022-8cc9de24-c118-4511-aae4-ac6cd3104c9f.gif" width="45%">
   <br>
 <p align="center">
-  <b>hello world</b>
+  <b>
+   <img src="https://hitscounter.dev/api/hit?url=https%3A%2F%2Fgithub.com%2Fconfettidrink%2Fconfettidrink&label=papitos&icon=power&color=%23146c43&message=&style=plastic&tz=America%2FLima" width=75"> </b>
   <br>
 </p>
 <p align="center">
@@ -13,5 +14,5 @@
 <br>
 <p align="center">
 
-  <img src="https://www.image2url.com/r2/default/gifs/1796875863022-8cc9de24-c118-4511-aae4-ac6cd3104c9f.gif" width="45%">
+  <img src="https://www.image2url.com/r2/default/gifs/17965875863022-8cc9de24-c118-4511-aae4-ac6cd3104c9f.gif" width="45%">
   <br>
