@@ -11,9 +11,9 @@
 <p align="center">
   <img src="https://cdn.imagetourls.com/image/24oAIKn1.jpg" alt="Descripción" width="300">
 </p>
-<br>
+
 <p align="center">
-<a href="https://colormytree.me/2026/01M90H94R5NXTYRQ1MVYZXT1MP">colormytree</a>
+<a href="https://colormytree.me/2026/01M90H94R5NXTYRQ1MVYZXT1MP">colormytree</a>  ෆ  <a href="https://pronouns.cc/@confettidrink">pronouns</a>
 
 <p align="center">
 
