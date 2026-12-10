@@ -1,16 +1,17 @@
-## Hi there 👋
 
-<!--
-**confettidrink/confettidrink** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
 
-Here are some ideas to get you started:
+  <img src="https://www.image2url.com/r2/default/gifs/1796875863022-8cc9de24-c118-4511-aae4-ac6cd3104c9f.gif" width="45%">
+  <br>
+<p align="center">
+  <b>hello world</b>
+  <br>
+</p>
+<p align="center">
+  <img src="https://cdn.imagetourls.com/image/24oAIKn1.jpg" alt="Descripción" width="300">
+</p>
+<br>
+<p align="center">
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+  <img src="https://www.image2url.com/r2/default/gifs/1796875863022-8cc9de24-c118-4511-aae4-ac6cd3104c9f.gif" width="45%">
+  <br>
