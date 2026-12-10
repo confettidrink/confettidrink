@@ -15,8 +15,8 @@
 
 <p align="center">
 
-  <img src="https://www.image2url.com/r2/default/gifs/17965875863022-8cc9de24-c118-4511-aae4-ac6cd3104c9f.gif" width="45%">
+  <img src="https://www.image2url.com/r2/default/gifs/1796875863022-8cc9de24-c118-4511-aae4-ac6cd3104c9f.gif" width="45%">
   </p>
-  <br>
+  
 
   
